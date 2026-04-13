@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kelly's Wear</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background:blueviolet ;
+    color: green;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #333;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+nav a {
+    color: black;
+    text-decoration: red;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.hero {
+    background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd53') center/cover;
+    color:blueviolet;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.products {
+    padding: 30px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: burlywood;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+button {
+    background:green ;
+    color: purple;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: gold;
+    color: black;
+}
+
+.contact {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Kelly's Wear</h1>
+<p>Your Fashion, Your Style</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Shop</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Welcome to Kelly's Wear</h1>
+<p>Kelly’s Wear, we believe that fashion is more than just clothing; it’s a way to express who you are. Our mission is to provide trendy, high-quality, and affordable outfits that help you look good and feel even better every day.
+We carefully select our collections to match modern fashion trends while keeping comfort and durability in mind. Whether you're dressing for a casual day out or a special occasion, Kelly’s Wear has something perfect for you.
+Our goal is to make shopping easy, enjoyable, and accessible for everyone. We are passionate about helping our customers stand out with confidence and style.</p>
+<section class="products" id="products">
+<h2 style="text-align:center;">Shop Our Collection</h2>
+
+<div class="product-grid">
+
+<div class="product">
+<img src="Unisex top.jpeg" alt="T-Shirt">
+<h3>Casual T-Shirt</h3>
+<p>GHS 150</p>
+<button onclick="orderNow('Casual T-Shirt')">Order Now</button>
+</div>
+
+<div class="product">
+<img src="Original leather shoe black.jpeg" alt="Shoe">
+<h3>Leather Shoe</h3>
+<p>GHS 400</p>
+<button onclick="orderNow('Leather Shoe')">Order Now</button>
+</div>
+
+<div class="product">
+<img src="Men black watch.jpeg" alt="Watch">
+<h3>Watch</h3>
+<p>GHS 150</p>
+<button onclick="orderNow('Watch')">Order Now</button>
+</div>
+
+<div class="product">
+<img src="top men.jpeg" alt="Top">
+<h3>Men Top</h3>
+<p>GHS 150</p>
+<button onclick="orderNow('Men Top')">Order Now</button>
+</div>
+
+<div class="product">
+<img src="picture top.jpeg" alt="Long Sleeve">
+<h3>picture top</h3>
+<p>GHS 100</p>
+<button onclick="orderNow('Picture top')">Order Now</button>
+</div>
+
+<div class="product">
+<img src="Uni sex short slevees.jpeg" alt="Short Sleeve">
+<h3>Uni sex short slevees</h3>
+<p>GHS 150</p>
+<button onclick="orderNow('Uni sex ') ">Order Now</button>    
+</div>
+
+<div class="product">
+<img src="Men brown watch.jpeg" alt="brown watch">
+<h3>brown watch</h3>
+<p>GHS 150</p>
+<button onclick="orderNow('brwon watch')">Order Now</button>    
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>📞 Phone: 0592945823</p>
+<p>📧 Email: kelowusu4567@gmail.com</p>
+</section>
+
+<footer>
+<p>&copy; 2026 Kelly's Wear. All rights reserved.</p>
+</footer>
+
+<script>
+function orderNow(product) {
+    let phone = "233592945823";
+    let message = `Hello, I want to order ${product}`;
+    let url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
